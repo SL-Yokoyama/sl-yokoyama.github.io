@@ -73,7 +73,7 @@ doi: [10.5281/zenodo.15369598](https://doi.org/10.5281/zenodo.15369598)
 # Presentations
 ## International
 ### <u>Invited</u>
-1. Yokoyama S. L. and Matsumoto Y., "**Dependence of the electron-to-ion temperature ratio on shock velocity of nonrelativistic collisionless shocks**", AAPPS-DPP2026 (Busan, South Korea, 2026.10, accepted)
+1. Yokoyama S. L. and Matsumoto Y., "**Dependence of the electron-to-ion temperature ratio on shock velocity of nonrelativistic collisionless shocks**", AAPPS-DPP2026 (Busan, South Korea, 2026.10)
 1. Yokoyama S. L. and Ohira Y., "**Heating of the intergalactic medium by cosmic rays in the early universe**", AAPPS-DPP2024 (Malacca, Malaysia, 2024.11)
 
 ### <u>Oral</u>
