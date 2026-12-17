@@ -3,6 +3,9 @@ layout: default
 title: 横山 将汰 (Shota L. Yokoyama)
 ---
 
+# News
+- **2026年12月21-23日** 第39回理論懇シンポジウム (ポスター ([PDF]()), 動画 ([MP4](https://drive.google.com/file/d/1mSplXtYiNlN6L476o_-QTXGYNnYAXKBn/view?usp=drive_link)))
+
 # Contacts
 〒464-8602 名古屋市千種区不老町 \
 名古屋大学大学院 理学研究科 Ta研 ([HP](https://www.astro-th.phys.nagoya-u.ac.jp/talab/index_j.html)) \
@@ -51,8 +54,9 @@ doi: [10.1093/mnras/stac2146](https://doi.org/10.1093/mnras/stac2146)
 doi: [10.3847/1538-4357/ab93c3](https://doi.org/10.3847/1538-4357/ab93c3)
 (arXiv: [2004.05765](https://arxiv.org/abs/2004.05765))
 
-<details>
-<summary><h2>Proceedings</h2></summary>
+<h2>Proceedings</h2>
+<details markdown=1>
+<summary>4 items</summary>
 
 1. Yokoyama S. L. and Ohira Y. (2025),
 "**Cosmic Ray Heating in the Early Universe: Joule Heating by Return Currents and its Impact on the Thermal Evolution of the Intergalactic Medium at Redshift around 10**", 39th International Cosmic Ray Conference (ICRC 2025), 157
@@ -102,7 +106,7 @@ doi: [10.5281/zenodo.15369598](https://doi.org/10.5281/zenodo.15369598)
 1. 横山 将汰, 松本 洋介, 「**非相対論的無衝突衝撃波における電子・イオン温度比の衝撃波速度依存性**」, 日本天文学会2026年秋季年会（岡山, 2026.9）
 1. 横山 将汰, 松本 洋介, 「**非相対論的衝撃波における電子・イオン温度比の衝撃波速度依存性**」, STEシミュレーション研究会（東京, 2026.3）
 
-<details>
+<details markdonw=1>
 <summary>他13件 (2020-2025年)</summary>
 
 1. 横山 将汰, 大平 豊, 「**宇宙線による初期宇宙の銀河間空間の加熱と21cm線による観測可能性**」, 日本天文学会2025年春季年会（茨城, 2025.3）
@@ -121,8 +125,9 @@ doi: [10.5281/zenodo.15369598](https://doi.org/10.5281/zenodo.15369598)
 
 </details>
 
-<details>
-<summary><h3><u>Poster</u></h3></summary>
+<h3><u>Poster</u></h3>
+<details markdown=1>
+<summary>12件</summary>
 
 1. 横山 将汰, 松本 洋介, 「**非相対論的無衝突衝撃波における電子・イオン温度比の衝撃波速度依存性と電子加熱過程**」, 第39回理論懇シンポジウム（京都, 2026.12）
 1. 横山 将汰, 松本 洋介, 「**宇宙線加熱による初期宇宙銀河間空間の温度・電離度進化のパラメータ依存性と21cm線信号への影響**」, 第38回理論懇シンポジウム（茨城, 2025.12）
