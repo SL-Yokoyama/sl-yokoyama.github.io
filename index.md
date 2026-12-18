@@ -4,7 +4,7 @@ title: 横山 将汰 (Shota L. Yokoyama)
 ---
 
 # News
-- **2026年12月21-23日** 第39回理論懇シンポジウム (ポスター ([PDF]()), 動画 ([MP4](https://drive.google.com/file/d/1mSplXtYiNlN6L476o_-QTXGYNnYAXKBn/view?usp=drive_link)))
+- **2026年12月21-23日** 第39回理論懇シンポジウム (ポスター ([PDF](files/rironkon_poster_2026.pdf)), 動画 ([MP4](https://drive.google.com/file/d/1mSplXtYiNlN6L476o_-QTXGYNnYAXKBn/view?usp=drive_link)))
 
 # Contacts
 〒464-8602 名古屋市千種区不老町 \
